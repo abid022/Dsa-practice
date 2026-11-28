@@ -89,19 +89,21 @@ void deleelmt(){
     scanf("%d",&dlid);
     
     int indx=-1;
-    if(indx == -1) {
+     for(int i=0;i<count;i++){
         
-        printf("Not found!\n");
-        
-        return; 
-    }
-    for(int i=0;i<count;i++){
         
         if(dlid==id[i]){
             indx=i;
            break;
         }
     }
+    if(indx == -1) {
+        
+        printf("Not found!\n");
+        
+        return; 
+    }
+   
     
     for(int i=indx;i<count-1;i++){
         id[i]=id[i+1];
@@ -188,7 +190,7 @@ int main() {
     
    int choice;
   while(1){
-   printf("Enter your oparetion number\ press (1) for Add new product \n press (2) for delete product \n press (3) for serch product \n press (4) update product quantity \n press (5) for display all available product \n");
+   printf("Enter your oparetion number\n press (1) for Add new product \n press (2) for delete product \n press (3) for serch product \n press (4) update product quantity \n press (5) for display all available product \n");
     scanf("%d",&choice);
     
         if (choice == 1) addproductinposi();
